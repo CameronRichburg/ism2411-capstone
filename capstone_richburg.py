@@ -8,7 +8,7 @@ Business Questions:
   2. Which industries make the bank money, and which lose it?
   3. Do riskier borrowers pay enough extra interest to cover the losses?
 
-AI Disclosure: [What, if anything, you used AI for]
+AI Disclosure: In the capstone report, I used AI to help me fix the formatting of the document to bring it from 3 pages to 2.
 """
 
 import pandas as pd
